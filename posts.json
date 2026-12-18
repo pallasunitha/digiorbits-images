@@ -1,32 +1,789 @@
 [
-  {"date": "2026-12-18", "caption": "Starting your web project on the right foot is all about planning and choosing the right tools. At DigiOrbits, we help you build fast, secure websites that grow with your business. Ready to transform your online presence? Visit digiorbits.in today or book a free consultation to discuss your project. #WebDevelopment #DigitalAgency #WebsiteDesign #TechSolutions #DigiOrbits #Bengaluru #DigitalMarketing #WebDesign", "image": "2026-12-18.jpg"},
-  {"date": "2026-12-19", "caption": "A strong SEO foundation starts with understanding what your customers are searching for. Our team crafts strategies that help you rank higher and reach more people online. Want to boost your visibility in 2027? Visit digiorbits.in or book a free consultation to get your personalized SEO roadmap. #SEO #DigitalMarketing #SEOTips #MarketingStrategy #DigiOrbits #Bengaluru #IndiaBusiness #OnlineMarketing", "image": "2026-12-19.jpg"},
-  {"date": "2026-12-20", "caption": "Keeping your website secure is not optional anymore. Regular updates, monitoring, and backups keep your business running smoothly. We handle the technical details so you can focus on what you do best. Curious about website security solutions? Visit digiorbits.in or book a free consultation to protect your digital assets. #WebSecurity #CyberSecurity #BusinessGrowth #ITSupport #DigiOrbits #Bengaluru #DigitalAgency", "image": "2026-12-20.jpg"},
-  {"date": "2026-12-21", "caption": "Mobile optimization isn't just about responsive design anymore. It's about delivering lightning-fast experiences that convert visitors into customers. Let's make your site mobile-first and ready for 2027. Visit digiorbits.in or book a free consultation to give your mobile experience an upgrade. #MobileFirst #WebDesign #UXDesign #DigitalAgency #DigiOrbits #Bengaluru #CustomerExperience", "image": "2026-12-21.jpg"},
-  {"date": "2026-12-22", "caption": "Content marketing is a marathon, not a sprint. Consistent, valuable content builds trust and drives engagement over time. Our content strategy helps you connect with your audience authentically. Need help creating a content plan that works? Visit digiorbits.in or book a free consultation to get started. #ContentMarketing #DigitalStrategy #BrandBuilding #DigiOrbits #Bengaluru #MarketingAgency", "image": "2026-12-22.jpg"},
-  {"date": "2026-12-23", "caption": "Social media is powerful when used strategically. It's about building relationships, not just pushing posts. We create social strategies that help your brand grow organically across all platforms. Ready to build a social media presence that converts? Visit digiorbits.in or book a free consultation today. #SocialMedia #DigitalMarketing #BrandGrowth #DigiOrbits #Bengaluru #IndiaDigital #MarketingTips", "image": "2026-12-23.jpg"},
-  {"date": "2026-12-24", "caption": "E-commerce success in today's market requires speed, security, and smart features. From product catalogs to checkout optimization, we help you build shopping experiences that keep customers coming back. Want an e-commerce store that drives sales? Visit digiorbits.in or book a free consultation to discuss your needs. #Ecommerce #OnlineStore #DigitalAgency #Bengaluru #IndiaBusiness #WebDevelopment", "image": "2026-12-24.jpg"},
-  {"date": "2026-12-25", "caption": "Email marketing still reigns supreme for direct communication with your audience. Our email campaigns are designed to engage and convert, with data driving every decision we make. Curious about email strategies that actually work? Visit digiorbits.in or book a free consultation to optimize your campaigns. #EmailMarketing #DigitalAgency #LeadGeneration #DigiOrbits #Bengaluru #MarketingStrategy", "image": "2026-12-25.jpg"},
-  {"date": "2026-12-26", "caption": "Video content is taking over feeds for a reason - it connects emotionally. Whether it's explainer videos or testimonial content, we help you tell your story effectively. Want to add video to your marketing mix? Visit digiorbits.in or book a free consultation to explore video marketing options. #VideoMarketing #ContentMarketing #DigitalAgency #DigiOrbits #Bengaluru #Storytelling", "image": "2026-12-26.jpg"},
-  {"date": "2026-12-27", "caption": "Data-driven decisions separate successful businesses from the rest. We help you collect, analyze, and act on data to grow your business intelligently. Ready to let data guide your growth? Visit digiorbits.in or book a free consultation to uncover your business insights. #Analytics #DataDriven #BusinessGrowth #DigiOrbits #Bengaluru #DigitalStrategy", "image": "2026-12-27.jpg"},
-  {"date": "2026-12-28", "caption": "Search engine optimization isn't a one-time setup. It's an ongoing process of improvement and adaptation. Our SEO experts stay ahead of algorithm changes to keep your business ranking high. Want to improve your search visibility? Visit digiorbits.in or book a free consultation to boost your rankings. #SEO #DigitalMarketing #SearchEngineOptimization #DigiOrbits #Bengaluru #MarketingAgency", "image": "2026-12-28.jpg"},
-  {"date": "2026-12-29", "caption": "Pay-per-click advertising can be your fastest path to visibility when done right. We manage campaigns that maximize your return on ad spend while minimizing waste. Ready to see immediate results with PPC? Visit digiorbits.in or book a free consultation to launch your first campaign. #PPC #GoogleAds #DigitalAdvertising #DigiOrbits #Bengaluru #OnlineMarketing", "image": "2026-12-29.jpg"},
-  {"date": "2026-12-30", "caption": "Social media advertising reaches your exact audience with precision targeting. From Facebook to LinkedIn, we run campaigns that drive qualified leads to your business. Want to grow your audience with paid social? Visit digiorbits.in or book a free consultation to get started. #SocialAds #FacebookAds #LinkedInMarketing #DigiOrbits #Bengaluru #DigitalMarketing", "image": "2026-12-30.jpg"},
-  {"date": "2026-12-31", "caption": "New year, new digital opportunities! A fresh start is the perfect time to upgrade your online presence and reach more customers. Let's make 2027 your most successful year yet. Visit digiorbits.in or book a free consultation to set your digital goals. #DigitalTransformation #NewYearGoals #BusinessGrowth #DigiOrbits #Bengaluru #MarketingAgency", "image": "2026-12-31.jpg"},
-  {"date": "2027-01-01", "caption": "Analytics help you understand what's working and what's not in your digital marketing efforts. We set up tracking that gives you clear insights and measurable results. Ready to see the numbers behind your campaigns? Visit digiorbits.in or book a free consultation to unlock your data. #Analytics #DataInsights #DigitalAgency #DigiOrbits #Bengaluru #MarketingStrategy", "image": "2027-01-01.jpg"},
-  {"date": "2027-01-02", "caption": "Customer journey mapping helps you understand how prospects move through your sales funnel. Identifying friction points means better experiences and higher conversions. Want to optimize your customer journey? Visit digiorbits.in or book a free consultation to map it out. #CustomerJourney #UXDesign #ConversionOptimization #DigiOrbits #Bengaluru #DigitalStrategy", "image": "2027-01-02.jpg"},
-  {"date": "2027-01-03", "caption": "Technical SEO ensures your site can be properly indexed and understood by search engines. From site speed to structured data, we make sure everything is optimized for success. Ready for technical SEO audit? Visit digiorbits.in or book a free consultation to check your site health. #TechnicalSEO #SiteSpeed #WebDevelopment #DigiOrbits #India #DigitalAgency", "image": "2027-01-03.jpg"},
-  {"date": "2027-01-04", "caption": "Link building remains one of the most powerful SEO tactics when done ethically. Our natural link-building strategies earn you high-quality backlinks that boost rankings. Want to build authority in your industry? Visit digiorbits.in or book a free consultation to discuss link strategies. #LinkBuilding #Backlinks #DigitalMarketing #DigiOrbits #Bengaluru #SEO", "image": "2027-01-04.jpg"},
-  {"date": "2027-01-05", "caption": "Local SEO helps businesses in Bengaluru and across India attract nearby customers. Optimized Google Business Profile, local citations, and reviews work together to drive foot traffic and phone calls. Ready to dominate local search? Visit digiorbits.in or book a free consultation to get found locally. #LocalSEO #GoogleMyBusiness #BengaluruBusiness #DigiOrbits #India #DigitalMarketing", "image": "2027-01-05.jpg"},
-  {"date": "2027-01-06", "caption": "Conversion rate optimization turns your website traffic into paying customers. A/B testing, heat mapping, and user testing reveal exactly what changes will increase sales. Want more leads from your existing traffic? Visit digiorbits.in or book a free consultation to optimize your funnel. #CRO #ConversionRate #WebDesign #DigiOrbits #Bengaluru #BusinessGrowth", "image": "2027-01-06.jpg"},
-  {"date": "2027-01-07", "caption": "Digital marketing certification from DigiOrbits ensures your team stays ahead of industry trends. Our comprehensive courses cover everything from basic concepts to advanced strategies. Ready to upskill your team? Visit digiorbits.in or book a free consultation about our training programs. #DigitalTraining #Certification #ITSkills #DigiOrbits #Bengaluru #CareerGrowth", "image": "2027-01-07.jpg"},
-  {"date": "2027-01-08", "caption": "ERP implementation can transform how your business operates. From accounting to inventory, we help you integrate systems that work together seamlessly. Want to streamline your business processes? Visit digiorbits.in or book a free consultation to explore ERP solutions. #ERP #BusinessSoftware #EnterpriseTech #DigiOrbits #Bengaluru #DigitalTransformation", "image": "2027-01-08.jpg"},
-  {"date": "2027-01-09", "caption": "Cloud solutions offer scalability and flexibility that traditional IT can't match. Migration, management, and security services keep your data protected while your business grows. Ready to move to the cloud? Visit digiorbits.in or book a free consultation for a cloud strategy. #CloudComputing #SaaSSolutions #ITSupport #DigiOrbits #Bengaluru #DigitalAgency", "image": "2027-01-09.jpg"},
-  {"date": "2027-01-10", "caption": "Database management is critical for business continuity and growth. Our experts handle setup, optimization, and ongoing maintenance so you never lose important data. Need database help? Visit digiorbits.in or book a free consultation to secure your data. #DatabaseManagement #MySQL #PostgreSQL #DigiOrbits #Bengaluru #ITServices", "image": "2027-01-10.jpg"},
-  {"date": "2027-01-11", "caption": "Website performance directly impacts user experience and search rankings. Optimization, caching, and CDN implementation ensure your site loads fast everywhere. Want a faster website? Visit digiorbits.in or book a free consultation for a performance audit. #WebsitePerformance #SiteSpeed #WordPress #DigiOrbits #India #DigitalAgency", "image": "2027-01-11.jpg"},
-  {"date": "2027-01-12", "caption": "Digital transformation means embracing technology to improve how you serve customers. We guide businesses through the journey from legacy systems to modern digital operations. Ready to transform your business? Visit digiorbits.in or book a free consultation to start the process. #DigitalTransformation #BusinessProcess #Innovation #DigiOrbits #Bengaluru #TechConsulting", "image": "2027-01-12.jpg"},
-  {"date": "2027-01-13", "caption": "Small businesses in Bengaluru thrive by being local and digital. We help you combine community presence with online reach to grow faster than competitors. Want to accelerate your small business growth? Visit digiorbits.in or book a free consultation for a growth plan. #SmallBusiness #Bengaluru #DigitalMarketing #DigiOrbits #StartupGrowth #IndiaBusiness", "image": "2027-01-13.jpg"},
-  {"date": "2027-01-14", "caption": "Mobile app development puts your business directly in your customers' pockets. From concept to app store, we build apps that engage and retain users. Ready to get an app? Visit digiorbits.in or book a free consultation to discuss your idea. #MobileApp #AppDevelopment #DigitalAgency #DigiOrbits #Bengaluru #StartupTech", "image": "2027-01-14.jpg"},
-  {"date": "2027-01-15", "caption": "AI and automation tools can save your business hours every week. We implement the right solutions for customer service, marketing, and operations. Want to work smarter? Visit digiorbits.in or book a free consultation to explore automation. #AI #Automation #BusinessEfficiency #DigiOrbits #Bengaluru #DigitalTransformation", "image": "2027-01-15.jpg"},
-  {"date": "2027-01-16", "caption": "Customer success is our measure of true partnership. We don't just deliver projects; we build ongoing relationships that drive continuous growth. Experience the DigiOrbits difference. Visit digiorbits.in or book a free consultation to start working together. #CustomerSuccess #ClientPartnership #DigitalAgency #DigiOrbits #Bengaluru #BusinessGrowth", "image": "2027-01-16.jpg"}
+  {
+    "date": "2026-12-18",
+    "caption": "Starting your web project on the right foot is all about planning and choosing the right tools. At DigiOrbits, we help you build fast, secure websites that grow with your business. Ready to transform your online presence? Visit digiorbits.in today or book a free consultation to discuss your project. #WebDevelopment #DigitalAgency #WebsiteDesign #TechSolutions #DigiOrbits #Bengaluru #DigitalMarketing #WebDesign",
+    "image": "2026-12-18.jpg",
+    "hashtags": [
+      "#WebDevelopment",
+      "#DigitalAgency",
+      "#WebsiteDesign",
+      "#TechSolutions",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#DigitalMarketing",
+      "#WebDesign"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "caption": "A strong SEO foundation starts with understanding what your customers are searching for. Our team crafts strategies that help you rank higher and reach more people online. Want to boost your visibility in 2027? Visit digiorbits.in or book a free consultation to get your personalized SEO roadmap. #SEO #DigitalMarketing #SEOTips #MarketingStrategy #DigiOrbits #Bengaluru #IndiaBusiness #OnlineMarketing",
+    "image": "2026-12-19.jpg",
+    "hashtags": [
+      "#SEO",
+      "#DigitalMarketing",
+      "#SEOTips",
+      "#MarketingStrategy",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#IndiaBusiness",
+      "#OnlineMarketing"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "caption": "Keeping your website secure is not optional anymore. Regular updates, monitoring, and backups keep your business running smoothly. We handle the technical details so you can focus on what you do best. Curious about website security solutions? Visit digiorbits.in or book a free consultation to protect your digital assets. #WebSecurity #CyberSecurity #BusinessGrowth #ITSupport #DigiOrbits #Bengaluru #DigitalAgency",
+    "image": "2026-12-20.jpg",
+    "hashtags": [
+      "#WebSecurity",
+      "#CyberSecurity",
+      "#BusinessGrowth",
+      "#ITSupport",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#DigitalAgency"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "caption": "Mobile optimization isn't just about responsive design anymore. It's about delivering lightning-fast experiences that convert visitors into customers. Let's make your site mobile-first and ready for 2027. Visit digiorbits.in or book a free consultation to give your mobile experience an upgrade. #MobileFirst #WebDesign #UXDesign #DigitalAgency #DigiOrbits #Bengaluru #CustomerExperience",
+    "image": "2026-12-21.jpg",
+    "hashtags": [
+      "#MobileFirst",
+      "#WebDesign",
+      "#UXDesign",
+      "#DigitalAgency",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#CustomerExperience"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "caption": "Content marketing is a marathon, not a sprint. Consistent, valuable content builds trust and drives engagement over time. Our content strategy helps you connect with your audience authentically. Need help creating a content plan that works? Visit digiorbits.in or book a free consultation to get started. #ContentMarketing #DigitalStrategy #BrandBuilding #DigiOrbits #Bengaluru #MarketingAgency",
+    "image": "2026-12-22.jpg",
+    "hashtags": [
+      "#ContentMarketing",
+      "#DigitalStrategy",
+      "#BrandBuilding",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#MarketingAgency"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "caption": "Social media is powerful when used strategically. It's about building relationships, not just pushing posts. We create social strategies that help your brand grow organically across all platforms. Ready to build a social media presence that converts? Visit digiorbits.in or book a free consultation today. #SocialMedia #DigitalMarketing #BrandGrowth #DigiOrbits #Bengaluru #IndiaDigital #MarketingTips",
+    "image": "2026-12-23.jpg",
+    "hashtags": [
+      "#SocialMedia",
+      "#DigitalMarketing",
+      "#BrandGrowth",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#IndiaDigital",
+      "#MarketingTips"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "caption": "E-commerce success in today's market requires speed, security, and smart features. From product catalogs to checkout optimization, we help you build shopping experiences that keep customers coming back. Want an e-commerce store that drives sales? Visit digiorbits.in or book a free consultation to discuss your needs. #Ecommerce #OnlineStore #DigitalAgency #Bengaluru #IndiaBusiness #WebDevelopment",
+    "image": "2026-12-24.jpg",
+    "hashtags": [
+      "#Ecommerce",
+      "#OnlineStore",
+      "#DigitalAgency",
+      "#Bengaluru",
+      "#IndiaBusiness",
+      "#WebDevelopment"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "caption": "Email marketing still reigns supreme for direct communication with your audience. Our email campaigns are designed to engage and convert, with data driving every decision we make. Curious about email strategies that actually work? Visit digiorbits.in or book a free consultation to optimize your campaigns. #EmailMarketing #DigitalAgency #LeadGeneration #DigiOrbits #Bengaluru #MarketingStrategy",
+    "image": "2026-12-25.jpg",
+    "hashtags": [
+      "#EmailMarketing",
+      "#DigitalAgency",
+      "#LeadGeneration",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#MarketingStrategy"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "caption": "Video content is taking over feeds for a reason - it connects emotionally. Whether it's explainer videos or testimonial content, we help you tell your story effectively. Want to add video to your marketing mix? Visit digiorbits.in or book a free consultation to explore video marketing options. #VideoMarketing #ContentMarketing #DigitalAgency #DigiOrbits #Bengaluru #Storytelling",
+    "image": "2026-12-26.jpg",
+    "hashtags": [
+      "#VideoMarketing",
+      "#ContentMarketing",
+      "#DigitalAgency",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#Storytelling"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "caption": "Data-driven decisions separate successful businesses from the rest. We help you collect, analyze, and act on data to grow your business intelligently. Ready to let data guide your growth? Visit digiorbits.in or book a free consultation to uncover your business insights. #Analytics #DataDriven #BusinessGrowth #DigiOrbits #Bengaluru #DigitalStrategy",
+    "image": "2026-12-27.jpg",
+    "hashtags": [
+      "#Analytics",
+      "#DataDriven",
+      "#BusinessGrowth",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#DigitalStrategy"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "caption": "Search engine optimization isn't a one-time setup. It's an ongoing process of improvement and adaptation. Our SEO experts stay ahead of algorithm changes to keep your business ranking high. Want to improve your search visibility? Visit digiorbits.in or book a free consultation to boost your rankings. #SEO #DigitalMarketing #SearchEngineOptimization #DigiOrbits #Bengaluru #MarketingAgency",
+    "image": "2026-12-28.jpg",
+    "hashtags": [
+      "#SEO",
+      "#DigitalMarketing",
+      "#SearchEngineOptimization",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#MarketingAgency"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "caption": "Pay-per-click advertising can be your fastest path to visibility when done right. We manage campaigns that maximize your return on ad spend while minimizing waste. Ready to see immediate results with PPC? Visit digiorbits.in or book a free consultation to launch your first campaign. #PPC #GoogleAds #DigitalAdvertising #DigiOrbits #Bengaluru #OnlineMarketing",
+    "image": "2026-12-29.jpg",
+    "hashtags": [
+      "#PPC",
+      "#GoogleAds",
+      "#DigitalAdvertising",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#OnlineMarketing"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "caption": "Social media advertising reaches your exact audience with precision targeting. From Facebook to LinkedIn, we run campaigns that drive qualified leads to your business. Want to grow your audience with paid social? Visit digiorbits.in or book a free consultation to get started. #SocialAds #FacebookAds #LinkedInMarketing #DigiOrbits #Bengaluru #DigitalMarketing",
+    "image": "2026-12-30.jpg",
+    "hashtags": [
+      "#SocialAds",
+      "#FacebookAds",
+      "#LinkedInMarketing",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#DigitalMarketing"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "caption": "New year, new digital opportunities! A fresh start is the perfect time to upgrade your online presence and reach more customers. Let's make 2027 your most successful year yet. Visit digiorbits.in or book a free consultation to set your digital goals. #DigitalTransformation #NewYearGoals #BusinessGrowth #DigiOrbits #Bengaluru #MarketingAgency",
+    "image": "2026-12-31.jpg",
+    "hashtags": [
+      "#DigitalTransformation",
+      "#NewYearGoals",
+      "#BusinessGrowth",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#MarketingAgency"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "caption": "Analytics help you understand what's working and what's not in your digital marketing efforts. We set up tracking that gives you clear insights and measurable results. Ready to see the numbers behind your campaigns? Visit digiorbits.in or book a free consultation to unlock your data. #Analytics #DataInsights #DigitalAgency #DigiOrbits #Bengaluru #MarketingStrategy",
+    "image": "2027-01-01.jpg",
+    "hashtags": [
+      "#Analytics",
+      "#DataInsights",
+      "#DigitalAgency",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#MarketingStrategy"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "caption": "Customer journey mapping helps you understand how prospects move through your sales funnel. Identifying friction points means better experiences and higher conversions. Want to optimize your customer journey? Visit digiorbits.in or book a free consultation to map it out. #CustomerJourney #UXDesign #ConversionOptimization #DigiOrbits #Bengaluru #DigitalStrategy",
+    "image": "2027-01-02.jpg",
+    "hashtags": [
+      "#CustomerJourney",
+      "#UXDesign",
+      "#ConversionOptimization",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#DigitalStrategy"
+    ]
+  },
+  {
+    "date": "2027-01-03",
+    "caption": "Technical SEO ensures your site can be properly indexed and understood by search engines. From site speed to structured data, we make sure everything is optimized for success. Ready for technical SEO audit? Visit digiorbits.in or book a free consultation to check your site health. #TechnicalSEO #SiteSpeed #WebDevelopment #DigiOrbits #India #DigitalAgency",
+    "image": "2027-01-03.jpg",
+    "hashtags": [
+      "#TechnicalSEO",
+      "#SiteSpeed",
+      "#WebDevelopment",
+      "#DigiOrbits",
+      "#India",
+      "#DigitalAgency"
+    ]
+  },
+  {
+    "date": "2027-01-04",
+    "caption": "Link building remains one of the most powerful SEO tactics when done ethically. Our natural link-building strategies earn you high-quality backlinks that boost rankings. Want to build authority in your industry? Visit digiorbits.in or book a free consultation to discuss link strategies. #LinkBuilding #Backlinks #DigitalMarketing #DigiOrbits #Bengaluru #SEO",
+    "image": "2027-01-04.jpg",
+    "hashtags": [
+      "#LinkBuilding",
+      "#Backlinks",
+      "#DigitalMarketing",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#SEO"
+    ]
+  },
+  {
+    "date": "2027-01-05",
+    "caption": "Local SEO helps businesses in Bengaluru and across India attract nearby customers. Optimized Google Business Profile, local citations, and reviews work together to drive foot traffic and phone calls. Ready to dominate local search? Visit digiorbits.in or book a free consultation to get found locally. #LocalSEO #GoogleMyBusiness #BengaluruBusiness #DigiOrbits #India #DigitalMarketing",
+    "image": "2027-01-05.jpg",
+    "hashtags": [
+      "#LocalSEO",
+      "#GoogleMyBusiness",
+      "#BengaluruBusiness",
+      "#DigiOrbits",
+      "#India",
+      "#DigitalMarketing"
+    ]
+  },
+  {
+    "date": "2027-01-06",
+    "caption": "Conversion rate optimization turns your website traffic into paying customers. A/B testing, heat mapping, and user testing reveal exactly what changes will increase sales. Want more leads from your existing traffic? Visit digiorbits.in or book a free consultation to optimize your funnel. #CRO #ConversionRate #WebDesign #DigiOrbits #Bengaluru #BusinessGrowth",
+    "image": "2027-01-06.jpg",
+    "hashtags": [
+      "#CRO",
+      "#ConversionRate",
+      "#WebDesign",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#BusinessGrowth"
+    ]
+  },
+  {
+    "date": "2027-01-07",
+    "caption": "Digital marketing certification from DigiOrbits ensures your team stays ahead of industry trends. Our comprehensive courses cover everything from basic concepts to advanced strategies. Ready to upskill your team? Visit digiorbits.in or book a free consultation about our training programs. #DigitalTraining #Certification #ITSkills #DigiOrbits #Bengaluru #CareerGrowth",
+    "image": "2027-01-07.jpg",
+    "hashtags": [
+      "#DigitalTraining",
+      "#Certification",
+      "#ITSkills",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#CareerGrowth"
+    ]
+  },
+  {
+    "date": "2027-01-08",
+    "caption": "ERP implementation can transform how your business operates. From accounting to inventory, we help you integrate systems that work together seamlessly. Want to streamline your business processes? Visit digiorbits.in or book a free consultation to explore ERP solutions. #ERP #BusinessSoftware #EnterpriseTech #DigiOrbits #Bengaluru #DigitalTransformation",
+    "image": "2027-01-08.jpg",
+    "hashtags": [
+      "#ERP",
+      "#BusinessSoftware",
+      "#EnterpriseTech",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#DigitalTransformation"
+    ]
+  },
+  {
+    "date": "2027-01-09",
+    "caption": "Cloud solutions offer scalability and flexibility that traditional IT can't match. Migration, management, and security services keep your data protected while your business grows. Ready to move to the cloud? Visit digiorbits.in or book a free consultation for a cloud strategy. #CloudComputing #SaaSSolutions #ITSupport #DigiOrbits #Bengaluru #DigitalAgency",
+    "image": "2027-01-09.jpg",
+    "hashtags": [
+      "#CloudComputing",
+      "#SaaSSolutions",
+      "#ITSupport",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#DigitalAgency"
+    ]
+  },
+  {
+    "date": "2027-01-10",
+    "caption": "Database management is critical for business continuity and growth. Our experts handle setup, optimization, and ongoing maintenance so you never lose important data. Need database help? Visit digiorbits.in or book a free consultation to secure your data. #DatabaseManagement #MySQL #PostgreSQL #DigiOrbits #Bengaluru #ITServices",
+    "image": "2027-01-10.jpg",
+    "hashtags": [
+      "#DatabaseManagement",
+      "#MySQL",
+      "#PostgreSQL",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#ITServices"
+    ]
+  },
+  {
+    "date": "2027-01-11",
+    "caption": "Website performance directly impacts user experience and search rankings. Optimization, caching, and CDN implementation ensure your site loads fast everywhere. Want a faster website? Visit digiorbits.in or book a free consultation for a performance audit. #WebsitePerformance #SiteSpeed #WordPress #DigiOrbits #India #DigitalAgency",
+    "image": "2027-01-11.jpg",
+    "hashtags": [
+      "#WebsitePerformance",
+      "#SiteSpeed",
+      "#WordPress",
+      "#DigiOrbits",
+      "#India",
+      "#DigitalAgency"
+    ]
+  },
+  {
+    "date": "2027-01-12",
+    "caption": "Digital transformation means embracing technology to improve how you serve customers. We guide businesses through the journey from legacy systems to modern digital operations. Ready to transform your business? Visit digiorbits.in or book a free consultation to start the process. #DigitalTransformation #BusinessProcess #Innovation #DigiOrbits #Bengaluru #TechConsulting",
+    "image": "2027-01-12.jpg",
+    "hashtags": [
+      "#DigitalTransformation",
+      "#BusinessProcess",
+      "#Innovation",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#TechConsulting"
+    ]
+  },
+  {
+    "date": "2027-01-13",
+    "caption": "Small businesses in Bengaluru thrive by being local and digital. We help you combine community presence with online reach to grow faster than competitors. Want to accelerate your small business growth? Visit digiorbits.in or book a free consultation for a growth plan. #SmallBusiness #Bengaluru #DigitalMarketing #DigiOrbits #StartupGrowth #IndiaBusiness",
+    "image": "2027-01-13.jpg",
+    "hashtags": [
+      "#SmallBusiness",
+      "#Bengaluru",
+      "#DigitalMarketing",
+      "#DigiOrbits",
+      "#StartupGrowth",
+      "#IndiaBusiness"
+    ]
+  },
+  {
+    "date": "2027-01-14",
+    "caption": "Mobile app development puts your business directly in your customers' pockets. From concept to app store, we build apps that engage and retain users. Ready to get an app? Visit digiorbits.in or book a free consultation to discuss your idea. #MobileApp #AppDevelopment #DigitalAgency #DigiOrbits #Bengaluru #StartupTech",
+    "image": "2027-01-14.jpg",
+    "hashtags": [
+      "#MobileApp",
+      "#AppDevelopment",
+      "#DigitalAgency",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#StartupTech"
+    ]
+  },
+  {
+    "date": "2027-01-15",
+    "caption": "AI and automation tools can save your business hours every week. We implement the right solutions for customer service, marketing, and operations. Want to work smarter? Visit digiorbits.in or book a free consultation to explore automation. #AI #Automation #BusinessEfficiency #DigiOrbits #Bengaluru #DigitalTransformation",
+    "image": "2027-01-15.jpg",
+    "hashtags": [
+      "#AI",
+      "#Automation",
+      "#BusinessEfficiency",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#DigitalTransformation"
+    ]
+  },
+  {
+    "date": "2027-01-16",
+    "caption": "Customer success is our measure of true partnership. We don't just deliver projects; we build ongoing relationships that drive continuous growth. Experience the DigiOrbits difference. Visit digiorbits.in or book a free consultation to start working together. #CustomerSuccess #ClientPartnership #DigitalAgency #DigiOrbits #Bengaluru #BusinessGrowth",
+    "image": "2027-01-16.jpg",
+    "hashtags": [
+      "#CustomerSuccess",
+      "#ClientPartnership",
+      "#DigitalAgency",
+      "#DigiOrbits",
+      "#Bengaluru",
+      "#BusinessGrowth"
+    ]
+  },
+  {
+    "date": "2027-01-17",
+    "caption": "Unlock the power of effective techniques with our proven approach. DigiOrbits helps businesses harness technology for sustainable growth. Ready for next-level innovation? Visit digiorbits.in or book a free consultation. #DigitalMarketing #MarketingStrategy #SocialMedia #DigiOrbits #BrandAwareness #Bengaluru",
+    "image": "2027-01-17.jpg",
+    "hashtags": [
+      "#DigitalMarketing",
+      "#MarketingStrategy",
+      "#SocialMedia",
+      "#DigiOrbits",
+      "#BrandAwareness",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-18",
+    "caption": "Transform your business with our reliable solutions expertise. At DigiOrbits, we combine creativity with technical excellence to deliver results you can measure. Curious about new possibilities? Visit digiorbits.in or book a free consultation to explore new possibilities. #SEO #SearchEngineOptimization #DigitalMarketing #DigiOrbits #OnlineVisibility #Bengaluru",
+    "image": "2027-01-18.jpg",
+    "hashtags": [
+      "#SEO",
+      "#SearchEngineOptimization",
+      "#DigitalMarketing",
+      "#DigiOrbits",
+      "#OnlineVisibility",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-19",
+    "caption": "Why settle for good when you can have exceptional outcomes? DigiOrbits delivers premium digital solutions that set you apart from the competition. Want to redefine your digital footprint? Visit digiorbits.in or book a free consultation today. #DataScience #Analytics #DataDriven #DigiOrbits #BusinessInsights #Bengaluru",
+    "image": "2027-01-19.jpg",
+    "hashtags": [
+      "#DataScience",
+      "#Analytics",
+      "#DataDriven",
+      "#DigiOrbits",
+      "#BusinessInsights",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-20",
+    "caption": "Discover how cutting-edge technology can transform your digital landscape. At DigiOrbits, we specialize in crafting innovative solutions that drive measurable growth for businesses. Ready to elevate your technology game? Visit digiorbits.in today or book a free consultation to explore possibilities. #ArtificialIntelligence #MachineLearning #AIIntegration #DigiOrbits #SmartTech #Bengaluru",
+    "image": "2027-01-20.jpg",
+    "hashtags": [
+      "#ArtificialIntelligence",
+      "#MachineLearning",
+      "#AIIntegration",
+      "#DigiOrbits",
+      "#SmartTech",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-21",
+    "caption": "In today's fast-paced digital world, creative strategies are essential for staying competitive. Our expert team at DigiOrbits ensures your business stays ahead with tailored approaches. Want to see immediate results? Visit digiorbits.in or book a free consultation. #DigitalStrategy #BrandBuilding #ContentCreation #DigiOrbits #MarketingTips #Bengaluru",
+    "image": "2027-01-21.jpg",
+    "hashtags": [
+      "#DigitalStrategy",
+      "#BrandBuilding",
+      "#ContentCreation",
+      "#DigiOrbits",
+      "#MarketingTips",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-22",
+    "caption": "Looking to maximize your online potential? DigiOrbits creates custom digital marketing plans that deliver real results. Ready to take your marketing to the next level? Visit digiorbits.in or book a free consultation to discuss your goals. #SocialMediaMarketing #ContentStrategy #DigitalGrowth #DigiOrbits #OnlineMarketing #Bengaluru",
+    "image": "2027-01-22.jpg",
+    "hashtags": [
+      "#SocialMediaMarketing",
+      "#ContentStrategy",
+      "#DigitalGrowth",
+      "#DigiOrbits",
+      "#OnlineMarketing",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-23",
+    "caption": "Your website is often the first impression customers have of your brand. We build websites that convert visitors into loyal customers. Want a website that drives results? Visit digiorbits.in or book a free consultation today. #WebDesign #UXUI #BusinessGrowth #DigiOrbits #ClientFocus #Bengaluru",
+    "image": "2027-01-23.jpg",
+    "hashtags": [
+      "#WebDesign",
+      "#UXUI",
+      "#BusinessGrowth",
+      "#DigiOrbits",
+      "#ClientFocus",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-24",
+    "caption": "Ready to stand out in the crowded digital landscape? DigiOrbits crafts compelling digital strategies that capture attention and drive action. Curious about how we can help? Visit digiorbits.in or book a free consultation. #BrandStrategy #DigitalPresence #OnlineBranding #DigiOrbits #MarketingExpertise #Bengaluru",
+    "image": "2027-01-24.jpg",
+    "hashtags": [
+      "#BrandStrategy",
+      "#DigitalPresence",
+      "#OnlineBranding",
+      "#DigiOrbits",
+      "#MarketingExpertise",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-25",
+    "caption": "From strategy to execution, we manage every aspect of your digital marketing campaign. Let DigiOrbits handle your marketing while you focus on running your business. Ready to delegate with confidence? Visit digiorbits.in or book a free consultation. #ManagedServices #MarketingOutsourcing #BusinessGrowth #DigiOrbits #AgencySupport #Bengaluru",
+    "image": "2027-01-25.jpg",
+    "hashtags": [
+      "#ManagedServices",
+      "#MarketingOutsourcing",
+      "#BusinessGrowth",
+      "#DigiOrbits",
+      "#AgencySupport",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-26",
+    "caption": "Data tells a story - we help you listen and act on it. DigiOrbits transforms raw data into actionable insights that drive your business forward. Want to make data-driven decisions? Visit digiorbits.in or book a free consultation. #DataAnalytics #BusinessIntelligence #DataDrivenDecisions #DigiOrbits #Insights #Bengaluru",
+    "image": "2027-01-26.jpg",
+    "hashtags": [
+      "#DataAnalytics",
+      "#BusinessIntelligence",
+      "#DataDrivenDecisions",
+      "#DigiOrbits",
+      "#Insights",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-27",
+    "caption": "Your digital tools should work FOR you, not against you. We implement technology solutions that streamline operations and save you time. Ready for smarter business tools? Visit digiorbits.in or book a free consultation. #BusinessAutomation #TechSolutions #Productivity #DigiOrbits #DigitalTools #Bengaluru",
+    "image": "2027-01-27.jpg",
+    "hashtags": [
+      "#BusinessAutomation",
+      "#TechSolutions",
+      "#Productivity",
+      "#DigiOrbits",
+      "#DigitalTools",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-28",
+    "caption": "Building a memorable brand takes more than a logo. DigiOrbits creates holistic brand experiences that resonate with your audience and differentiate you from competitors. Want to build brand recognition? Visit digiorbits.in or book a free consultation. #BrandIdentity #BrandStrategy #MarketingConsulting #DigiOrbits #BrandDevelopment #Bengaluru",
+    "image": "2027-01-28.jpg",
+    "hashtags": [
+      "#BrandIdentity",
+      "#BrandStrategy",
+      "#MarketingConsulting",
+      "#DigiOrbits",
+      "#BrandDevelopment",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-29",
+    "caption": "Your marketing should speak directly to your ideal customer. We develop targeted campaigns that reach the right people with the right message. Ready for better ROI on marketing? Visit digiorbits.in or book a free consultation. #TargetedMarketing #CampaignDevelopment #ROI #DigiOrbits #CustomerAcquisition #Bengaluru",
+    "image": "2027-01-29.jpg",
+    "hashtags": [
+      "#TargetedMarketing",
+      "#CampaignDevelopment",
+      "#ROI",
+      "#DigiOrbits",
+      "#CustomerAcquisition",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-30",
+    "caption": "Success in digital marketing requires the right mix of art and science. At DigiOrbits, our award-winning team blends creativity with analytics for exceptional results. Curious about our approach? Visit digiorbits.in or book a free consultation. #DigitalInnovation #CreativeStrategy #MarketingExcellence #DigiOrbits #AwardWinning #Bengaluru",
+    "image": "2027-01-30.jpg",
+    "hashtags": [
+      "#DigitalInnovation",
+      "#CreativeStrategy",
+      "#MarketingExcellence",
+      "#DigiOrbits",
+      "#AwardWinning",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-01-31",
+    "caption": "Your customers are online - are you where they are? DigiOrbits ensures your business has a strong presence across all relevant digital channels. Want to expand your reach? Visit digiorbits.in or book a free consultation today. #MultiChannelMarketing #DigitalPresence #OnlineReach #DigiOrbits #CustomerEngagement #Bengaluru",
+    "image": "2027-01-31.jpg",
+    "hashtags": [
+      "#MultiChannelMarketing",
+      "#DigitalPresence",
+      "#OnlineReach",
+      "#DigiOrbits",
+      "#CustomerEngagement",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-01",
+    "caption": "Quality content is the foundation of successful marketing. DigiOrbits creates engaging content that educates, entertains, and converts prospects into customers. Ready for content that converts? Visit digiorbits.in or book a free consultation. #ContentStrategy #ContentMarketing #EngagingContent #DigiOrbits #ConversionContent #Bengaluru",
+    "image": "2027-02-01.jpg",
+    "hashtags": [
+      "#ContentStrategy",
+      "#ContentMarketing",
+      "#EngagingContent",
+      "#DigiOrbits",
+      "#ConversionContent",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-02",
+    "caption": "Your business deserves marketing that adapts to it. We create flexible strategies that grow with your company and evolve with market changes. Want customized marketing? Visit digiorbits.in or book a free consultation. #AdaptiveMarketing #FlexibleStrategy #BusinessGrowth #DigiOrbits #CustomMarketing #Bengaluru",
+    "image": "2027-02-02.jpg",
+    "hashtags": [
+      "#AdaptiveMarketing",
+      "#FlexibleStrategy",
+      "#BusinessGrowth",
+      "#DigiOrbits",
+      "#CustomMarketing",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-03",
+    "caption": "In a digital-first world, your online reputation matters more than ever. DigiOrbits helps you build and protect your brand reputation across all channels. Curious about reputation management? Visit digiorbits.in or book a free consultation. #BrandReputation #ReputationManagement #OnlineReputation #DigiOrbits #TrustBuilding #Bengaluru",
+    "image": "2027-02-03.jpg",
+    "hashtags": [
+      "#BrandReputation",
+      "#ReputationManagement",
+      "#OnlineReputation",
+      "#DigiOrbits",
+      "#TrustBuilding",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-04",
+    "caption": "Every business has unique needs, and your marketing should reflect that. DigiOrbits crafts bespoke solutions that align with your specific business goals and target audience. Want personalized marketing? Visit digiorbits.in or book a free consultation today. #CustomMarketing #PersonalizedStrategy #BusinessGoals #DigiOrbits #TailoredSolutions #Bengaluru",
+    "image": "2027-02-04.jpg",
+    "hashtags": [
+      "#CustomMarketing",
+      "#PersonalizedStrategy",
+      "#BusinessGoals",
+      "#DigiOrbits",
+      "#TailoredSolutions",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-05",
+    "caption": "Your marketing should speak directly to your ideal customer. We develop targeted campaigns that reach the right people with the right message. Ready for better ROI on marketing? Visit digiorbits.in or book a free consultation. #Martech #MarketingTechnology #TechTrends #DigiOrbits #Innovation #Bengaluru",
+    "image": "2027-02-05.jpg",
+    "hashtags": [
+      "#Martech",
+      "#MarketingTechnology",
+      "#TechTrends",
+      "#DigiOrbits",
+      "#Innovation",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-06",
+    "caption": "Your audience wants to hear from you - the question is: what are they listening to? DigiOrbits helps you find the right voice and platform to connect with your customers. Want to improve your messaging? Visit digiorbits.in or book a free consultation. #AudienceEngagement #Messaging #BrandVoice #DigiOrbits #CustomerConnection #Bengaluru",
+    "image": "2027-02-06.jpg",
+    "hashtags": [
+      "#AudienceEngagement",
+      "#Messaging",
+      "#BrandVoice",
+      "#DigiOrbits",
+      "#CustomerConnection",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-07",
+    "caption": "A clear digital strategy is your roadmap to success. DigiOrbits helps you define and execute a roadmap that aligns with your business objectives. Ready for strategic clarity? Visit digiorbits.in or book a free consultation to discuss your vision. #DigitalRoadmap #StrategicPlanning #BusinessVision #DigiOrbits #GrowthStrategy #Bengaluru",
+    "image": "2027-02-07.jpg",
+    "hashtags": [
+      "#DigitalRoadmap",
+      "#StrategicPlanning",
+      "#BusinessVision",
+      "#DigiOrbits",
+      "#GrowthStrategy",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-08",
+    "caption": "Your online presence is your 24/7 salesperson. At DigiOrbits, we create digital experiences that work around the clock to attract and convert leads. Want an always-on sales team? Visit digiorbits.in or book a free consultation. #DigitalPresence #LeadGeneration #24_7Marketing #DigiOrbits #OnlineSales #Bengaluru",
+    "image": "2027-02-08.jpg",
+    "hashtags": [
+      "#DigitalPresence",
+      "#LeadGeneration",
+      "#24_7Marketing",
+      "#DigiOrbits",
+      "#OnlineSales",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-09",
+    "caption": "Digital marketing is about building relationships, not just pushing messages. DigiOrbits creates authentic connections that turn followers into loyal customers. Ready for meaningful engagement? Visit digiorbits.in or book a free consultation. #AuthenticMarketing #CustomerRelationships #EngagementMarketing #DigiOrbits #CustomerLoyalty #Bengaluru",
+    "image": "2027-02-09.jpg",
+    "hashtags": [
+      "#AuthenticMarketing",
+      "#CustomerRelationships",
+      "#EngagementMarketing",
+      "#DigiOrbits",
+      "#CustomerLoyalty",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-10",
+    "caption": "Your business is unique - your marketing should be too. DigiOrbits creates personalized approaches that reflect your brand's personality and values. Want marketing that truly represents you? Visit digiorbits.in or book a free consultation. #BrandPersonality #PersonalizedMarketing #ValueBased #DigiOrbits #BrandValues #Bengaluru",
+    "image": "2027-02-10.jpg",
+    "hashtags": [
+      "#BrandPersonality",
+      "#PersonalizedMarketing",
+      "#ValueBased",
+      "#DigiOrbits",
+      "#BrandValues",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-11",
+    "caption": "Measuring marketing success has never been easier. At DigiOrbits, we provide clear metrics and reports that show the impact of your investment. Want transparent results? Visit digiorbits.in or book a free consultation. #MarketingMetrics #PerformanceReporting #ROITracking #DigiOrbits #Transparency #Bengaluru",
+    "image": "2027-02-11.jpg",
+    "hashtags": [
+      "#MarketingMetrics",
+      "#PerformanceReporting",
+      "#ROITracking",
+      "#DigiOrbits",
+      "#Transparency",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-12",
+    "caption": "Social media is more powerful than ever for business growth. DigiOrbits helps you leverage social platforms to build brand awareness and drive conversions. Ready for social success? Visit digiorbits.in or book a free consultation today. #SocialMediaGrowth #BrandAwareness #LeadGeneration #DigiOrbits #SocialConversions #Bengaluru",
+    "image": "2027-02-12.jpg",
+    "hashtags": [
+      "#SocialMediaGrowth",
+      "#BrandAwareness",
+      "#LeadGeneration",
+      "#DigiOrbits",
+      "#SocialConversions",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-13",
+    "caption": "E-commerce success requires more than just a product catalog. DigiOrbits optimizes your entire shopping experience from discovery to delivery. Want to boost online sales? Visit digiorbits.in or book a free consultation. #EcommerceOptimization #OnlineStoreGrowth #SalesConversion #DigiOrbits #ShoppingExperience #Bengaluru",
+    "image": "2027-02-13.jpg",
+    "hashtags": [
+      "#EcommerceOptimization",
+      "#OnlineStoreGrowth",
+      "#SalesConversion",
+      "#DigiOrbits",
+      "#ShoppingExperience",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-14",
+    "caption": "Valentine's Day is the perfect time to show your customers they matter. DigiOrbits helps you create special campaigns that strengthen customer relationships. Ready for some love this Valentine's Day? Visit digiorbits.in or book a free consultation. #ValentinesDay #CustomerLove #RelationshipMarketing #DigiOrbits #SpecialCampaigns #Bengaluru",
+    "image": "2027-02-14.jpg",
+    "hashtags": [
+      "#ValentinesDay",
+      "#CustomerLove",
+      "#RelationshipMarketing",
+      "#DigiOrbits",
+      "#SpecialCampaigns",
+      "#Bengaluru"
+    ]
+  },
+  {
+    "date": "2027-02-15",
+    "caption": "AI is reshaping how businesses operate - are you ready to embrace the future? DigiOrbits integrates AI solutions that make your business smarter and more efficient. Want to get AI-ready? Visit digiorbits.in or book a free consultation to explore possibilities. #AIRevolution #FutureReady #DigitalTransformation #DigiOrbits #TechFuture #Bengaluru",
+    "image": "2027-02-15.jpg",
+    "hashtags": [
+      "#AIRevolution",
+      "#FutureReady",
+      "#DigitalTransformation",
+      "#DigiOrbits",
+      "#TechFuture",
+      "#Bengaluru"
+    ]
+  }
 ]
